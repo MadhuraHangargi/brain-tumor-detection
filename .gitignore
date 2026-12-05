@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+ai_env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets
+data/
+seg_data/
+
+# AI model checkpoints
+*.pth
+*.pt
+
+# Generated results
+results/
+Audit_Report_*/
+visual_results/
+
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/

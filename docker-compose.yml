@@ -1,0 +1,18 @@
+services:
+  frontend:
+    image: brain-tumor-frontend:v2
+    container_name: brain-frontend
+    ports:
+      - "3000:80"
+
+  backend:
+    image: brain-tumor-backend:v1
+    container_name: brain-backend
+    ports:
+      - "8080:8080"
+
+  ai:
+    image: brain-tumor-ai:v1
+    container_name: brain-ai
+    ports:
+      - "8000:8000"
